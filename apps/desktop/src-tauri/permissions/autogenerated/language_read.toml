@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-language-read"
+description = "Enables the language_read command without any pre-configured scope."
+commands.allow = ["language_read"]
+
+[[permission]]
+identifier = "deny-language-read"
+description = "Denies the language_read command without any pre-configured scope."
+commands.deny = ["language_read"]
